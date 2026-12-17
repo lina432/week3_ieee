@@ -1,4 +1,7 @@
 # Demo
+<img width="1209" height="2553" alt="week 3 ieee 2" src="https://github.com/user-attachments/assets/e6f38ff9-033e-405e-9375-ab15f6524100" />
+<img width="1209" height="2553" alt="week 3 ieee" src="https://github.com/user-attachments/assets/aa20c56a-e69c-4aff-8a12-933d995f0b63" />
+
 
 # Quiz Question Creator
 
